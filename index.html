@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lenny Taurines — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAV ────────────────────────────────────── -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">LT</a>
+      <div class="nav-links">
+        <a href="#about"    data-i18n="nav_about">About</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#skills"   data-i18n="nav_skills">Skills</a>
+        <a href="https://github.com/Lennyspace" target="_blank" rel="noopener" class="github-link" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.341-3.369-1.341-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.744 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+        </a>
+        <button id="lang-toggle" class="lang-btn">FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── HERO ──────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-inner">
+      <p class="hero-greeting" data-i18n="hero_greeting">Hi, I'm</p>
+      <h1 class="hero-name" data-i18n="hero_name">Lenny Taurines</h1>
+      <p class="hero-role" data-i18n="hero_role">Software Engineer</p>
+      <p class="hero-sub"  data-i18n="hero_sub">EPITA Paris · ING1 · Seeking internship</p>
+      <a href="#projects" class="hero-cta" data-i18n="hero_cta">View my work</a>
+    </div>
+    <div class="hero-deco" aria-hidden="true">
+      <div class="deco-ring deco-ring-1"></div>
+      <div class="deco-ring deco-ring-2"></div>
+      <div class="deco-ring deco-ring-3"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────── -->
+  <section id="about" class="section reveal">
+    <div class="section-label" data-i18n="about_label">About me</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="about-title" data-i18n="about_title">Building things<br>from the ground up.</h2>
+      </div>
+      <div class="about-right">
+        <p data-i18n="about_p1"></p>
+        <p data-i18n="about_p2"></p>
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-n">8</span>
+            <span class="stat-l" data-i18n="stat_projects">Projects completed</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">~9k</span>
+            <span class="stat-l" data-i18n="stat_loc">Lines of C written</span>
+          </div>
+          <div class="stat">
+            <span class="stat-n">7</span>
+            <span class="stat-l" data-i18n="stat_collab">Collaborators</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ───────────────────────────────── -->
+  <section id="projects" class="section reveal">
+    <div class="section-label" data-i18n="projects_label">Work</div>
+    <h2 class="section-title" data-i18n="projects_title">Projects</h2>
+    <div class="projects-list" id="projects-list">
+      <!-- injected by JS -->
+    </div>
+  </section>
+
+  <!-- ── SKILLS ────────────────────────────────── -->
+  <section id="skills" class="section reveal">
+    <div class="section-label" data-i18n="skills_label">Expertise</div>
+    <h2 class="section-title" data-i18n="skills_title">What I work with</h2>
+    <div class="skills-grid">
+      <div class="skill-block">
+        <h3>Languages</h3>
+        <ul>
+          <li>C / C99 <span class="skill-level high"></span></li>
+          <li>Java 21 <span class="skill-level mid"></span></li>
+          <li>Python <span class="skill-level mid"></span></li>
+          <li>Bash <span class="skill-level mid"></span></li>
+          <li>C# <span class="skill-level mid"></span></li>
+          <li>Assembly x86 <span class="skill-level low"></span></li>
+        </ul>
+      </div>
+      <div class="skill-block">
+        <h3>Systems programming</h3>
+        <ul>
+          <li>Memory allocators</li>
+          <li>POSIX / Linux</li>
+          <li>Lexer / parser / AST</li>
+          <li>Process &amp; daemon</li>
+          <li>Sockets &amp; IPC</li>
+          <li>Neural networks (C)</li>
+        </ul>
+      </div>
+      <div class="skill-block">
+        <h3>Libraries & Tools</h3>
+        <ul>
+          <li>GDB &amp; Valgrind</li>
+          <li>SDL2 &amp; GTK3</li>
+          <li>Quarkus / REST</li>
+          <li>Git</li>
+          <li>Unity</li>
+        </ul>
+      </div>
+      <div class="skill-block">
+        <h3>Concepts</h3>
+        <ul>
+          <li>Deep reinforcement learning</li>
+          <li>Test-driven development</li>
+          <li>Layered architecture</li>
+          <li>Agile / Scrum</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────── -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-name">Lenny Taurines</div>
+        <div class="footer-role"><a href="https://www.epita.fr" target="_blank" rel="noopener" class="footer-epita-link" data-i18n="footer_role">3rd year student · EPITA Paris</a></div>
+      </div>
+      <div class="footer-copy" data-i18n="footer_copy">© 2024 Lenny Taurines</div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
